@@ -1,0 +1,5 @@
+CREATE TABLE links (
+  owner TEXT NOT NULL PRIMARY KEY,
+  rev TEXT NOT NULL,
+  vault TEXT NOT NULL
+);
